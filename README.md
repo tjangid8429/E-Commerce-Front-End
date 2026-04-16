@@ -14,17 +14,21 @@ The UI includes product listings, navigation sections, and basic user interactio
 It helps users browse products efficiently while showcasing front-end development skills.
 
 Features
-Responsive design for all devices
-Clean and modern layout
-Interactive UI elements
-Product display section
+
+Responsive design for all devices,
+Clean and modern layout,
+Interactive UI elements,
+Product display section and
 Easy navigation
 
 Technologies Used
-HTML
-CSS
+
+HTML,
+CSS and
 JavaScript
 
 Author
+
 Tarun Jangid
+
 Internship Project
