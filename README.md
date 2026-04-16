@@ -1,6 +1,7 @@
 E-Commerce UI Project
 
 Problem Statement
+
 Online shopping platforms often have complex and cluttered interfaces that confuse users and reduce engagement.
 Many beginners also struggle to design a clean, responsive, and user-friendly e-commerce UI.
 There is a need for a simple and intuitive interface that enhances user experience.
